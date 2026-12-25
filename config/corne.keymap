@@ -152,16 +152,6 @@
             key-positions = <37 16>;
         };
 
-        copy {
-            bindings = <&kp LC(INSERT)>;
-            key-positions = <30 40>;
-        };
-
-        paste {
-            bindings = <&kp RS(INSERT)>;
-            key-positions = <40 31>;
-        };
-
         tog-layer-3 {
             bindings = <&mo 5>;
             key-positions = <24 25>;
@@ -188,28 +178,8 @@
         };
 
         win-tab-right {
-            bindings = <&kp LG(TAB)>;
+            bindings = <&kp LG(LA(TAB))>;
             key-positions = <39 18>;
-        };
-
-        next_workspace_right {
-            bindings = <&kp LA(LG(RIGHT))>;
-            key-positions = <39 20>;
-        };
-
-        prev_workspace_right {
-            bindings = <&kp LA(LG(LEFT))>;
-            key-positions = <39 19>;
-        };
-
-        prev_workspace_left {
-            bindings = <&kp LG(LA(LEFT))>;
-            key-positions = <38 15>;
-        };
-
-        next_workspace_left {
-            bindings = <&kp LG(LA(RIGHT))>;
-            key-positions = <38 16>;
         };
 
         move_next_mon {
@@ -297,10 +267,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp TILDE        &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT     &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
-&caps_word       &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9          &kp NUMBER_0           &kp F12
-&kp PRINTSCREEN  &kp F1           &kp F2        &kp F3        &kp F4        &kp F5          &kp F6        &kp F7         &kp F8        &kp F9                &kp F10                &kp F11
-                                                &kp LG(D)     &trans        &kp LG(S)       &trans        &trans         &trans
+&kp TILDE  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT     &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
+&kp GRAVE  &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9          &kp NUMBER_0           &kp DOT
+&kp F12    &kp F1           &kp F2        &kp F3        &kp F4        &kp F5          &kp F6        &kp F7         &kp F8        &kp F9                &kp F10                &kp F11
+                                          &kp LG(D)     &trans        &kp LG(S)       &trans        &trans         &trans
             >;
         };
 
@@ -312,32 +282,32 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp PAUSE_BREAK  &kp F16  &kp F17  &kp F18  &kp F19  &kp F20    &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP   &kp END         &kp PRINTSCREEN  &kp DELETE
-&kp CAPS         &kp F11  &kp F12  &kp F13  &kp F14  &kp F15    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT       &kp K_APP        &kp GRAVE
-&kp SCROLLLOCK   &kp F21  &kp F22  &kp F23  &kp F24  &trans     &kp MINUS       &kp PLUS        &kp EQUAL     &kp UNDERSCORE  &kp BACKSLASH    &kp PIPE
-                                   &trans   &trans   &trans     &kp LG(R)       &trans          &kp LG(Z)
+&kp PAUSE_BREAK  &kp LG(F16)  &kp LG(F17)  &kp LG(F18)  &kp LG(F19)  &kp LG(F20)    &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP   &kp END         &kp PRINTSCREEN  &kp DELETE
+&kp CAPS         &kp LG(F11)  &kp LG(F12)  &kp LG(F13)  &kp LG(F14)  &kp LG(F15)    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT       &kp K_APP        &kp LG(K_APP)
+&kp SCROLLLOCK   &kp LG(F21)  &kp LG(F22)  &kp LG(F23)  &kp LG(F24)  &kp LG(F10)    &kp MINUS       &kp PLUS        &kp EQUAL     &kp UNDERSCORE  &kp BACKSLASH    &kp PIPE
+                                           &kp LG(F7)   &kp LG(F8)   &kp LG(F9)     &kp LG(R)       &trans          &kp LG(Z)
             >;
         };
 
-        wm_control_left {
+        wm_control {
             bindings = <
 &kp LA(TAB)       &kp LG(LS(NUMBER_1))  &kp LG(LS(NUMBER_2))  &kp LG(LS(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LG(LS(N5))    &kp LG(LS(NUMBER_6))  &kp LG(LS(N7))  &kp LG(LS(N8))      &kp LG(LS(N9))  &kp LG(LS(N0))  &kp LA(TAB)
 &kp LG(TAB)       &kp LG(NUMBER_1)      &kp LG(NUMBER_2)      &kp LG(NUMBER_3)      &kp LG(NUMBER_4)      &kp LG(N5)        &kp LG(NUMBER_6)      &kp LG(N7)      &kp LG(N8)          &kp LG(N9)      &kp LG(N0)      &kp LG(TAB)
 &kp LG(LS(LEFT))  &kp LG(LC(NUMBER_1))  &kp LG(LC(NUMBER_2))  &kp LG(LC(NUMBER_3))  &kp LG(LC(NUMBER_4))  &kp LG(LC(N5))    &kp LG(LC(NUMBER_6))  &kp LG(LC(N7))  &kp LG(LC(N8))      &kp LG(LC(N9))  &kp LG(LC(N0))  &kp LG(LS(RIGHT))
-                                                              &kp LG(LS(LC(DOWN)))  &kp LC(INSERT)        &kp LS(INSERT)    &kp LG(LC(ENTER))     &kp LG(Z)       &kp LG(LC(LS(UP)))
+                                                              &none                 &kp LC(INSERT)        &kp LS(INSERT)    &kp LG(LC(ENTER))     &kp LG(Z)       &kp LG(LC(LS(UP)))
             >;
         };
 
-        wm_control_right {
+        find_window {
             bindings = <
-&kp LA(TAB)       &kp LG(LS(LA(NUMBER_1)))  &kp LG(LS(LA(NUMBER_2)))  &kp LG(LS(LA(NUMBER_3)))  &kp LG(LS(LA(NUMBER_4)))  &kp LG(LS(LA(N5)))    &kp LG(LS(LA(NUMBER_6)))  &kp LG(LS(LA(N7)))  &kp LG(LS(LA(N8)))  &kp LG(LS(LA(N9)))  &kp LG(LS(LA(N0)))  &kp LA(TAB)
-&kp LG(TAB)       &kp LG(LA(NUMBER_1))      &kp LG(LA(NUMBER_2))      &kp LG(LA(NUMBER_3))      &kp LG(LA(NUMBER_4))      &kp LG(LA(N5))        &kp LG(LA(NUMBER_6))      &kp LG(LA(N7))      &kp LG(LA(N8))      &kp LG(LA(N9))      &kp LG(LA(N0))      &kp LG(TAB)
-&kp LG(LS(LEFT))  &kp LG(LC(LA(NUMBER_1)))  &kp LG(LC(LA(NUMBER_2)))  &kp LG(LC(LA(NUMBER_3)))  &kp LG(LC(LA(NUMBER_4)))  &kp LG(LC(LA(N5)))    &kp LG(LC(LA(NUMBER_6)))  &kp LG(LC(LA(N7)))  &kp LG(LC(LA(N8)))  &kp LG(LC(LA(N9)))  &kp LG(LC(LA(N0)))  &kp LG(LS(RIGHT))
-                                                                      &kp LG(LS(LC(DOWN)))      &kp LC(INSERT)            &kp LS(INSERT)        &kp LG(LC(ENTER))         &kp LG(Z)           &kp LG(LC(LS(UP)))
+&kp LS(F13)  &kp LS(F14)  &kp LS(F15)  &kp LS(F16)      &kp LS(F17)      &kp LS(F18)        &kp LS(F19)      &kp LS(F20)      &kp LS(F21)  &kp LS(F22)  &kp LS(F23)  &kp LS(F24)
+&kp F13      &kp F14      &kp F15      &kp F16          &kp F17          &kp F18            &kp F19          &kp F20          &kp F21      &kp F22      &kp F23      &kp F24
+&kp LC(F13)  &kp LC(F14)  &kp LC(F15)  &kp LC(F16)      &kp LC(F17)      &kp LC(F18)        &kp LC(F19)      &kp LC(F20)      &kp LC(F21)  &kp LC(F22)  &kp LC(F23)  &kp LC(F24)
+                                       &kp LC(LS(F13))  &kp LS(LC(F14))  &kp LC(LS(F15))    &kp LC(LS(F16))  &kp LS(LC(F17))  &none
             >;
         };
 
-        layer_6 {
+        calc {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &kp KP_EQUAL  &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp PERCENT      &kp BACKSPACE
 &trans  &trans  &trans  &trans  &trans  &trans    &kp KP_PLUS   &kp KP_N4  &kp KP_N5   &kp KP_N6  &kp KP_MULTIPLY  &kp KP_LEFT_PARENTHESIS
@@ -356,5 +326,17 @@
         };
     };
 
-    conditional_layers { compatible = "zmk,conditional-layers"; };
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        calc {
+            if-layers = <1 3>;
+            then-layer = <5>;
+        };
+
+        media {
+            if-layers = <2 4>;
+            then-layer = <6>;
+        };
+    };
 };
