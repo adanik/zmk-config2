@@ -255,7 +255,7 @@
 &kp ESCAPE                &kp Q               &kp W               &kp E            &kp R                 &kp T                     &kp Y                     &kp U                  &kp I            &kp O                &kp P                        &kp BACKSPACE
 &kp TAB                   &hr_mod LEFT_WIN A  &hr_mod LEFT_ALT S  &hr_mod LCTRL D  &hr_mod LEFT_SHIFT F  &kp G                     &kp H                     &hr_mod RIGHT_SHIFT J  &hr_mod RCTRL K  &hr_mod RIGHT_ALT L  &hr_mod RIGHT_WIN SEMICOLON  &kp SINGLE_QUOTE
 &hr_mod LEFT_CONTROL INS  &kp Z               &kp X               &kp C            &kp V                 &kp B                     &kp N                     &kp M                  &kp COMMA        &kp DOT              &kp FSLH                     &hr_mod RIGHT_ALT INSERT
-                                                                  &sl 3            &mo 1                 &hr_mod LEFT_WIN SPACE    &hr_mod RIGHT_GUI RETURN  &mo 2                  &sl 4
+                                                                  &mo 3            &mo 1                 &hr_mod LEFT_WIN SPACE    &hr_mod RIGHT_GUI RETURN  &mo 2                  &mo 4
             >;
         };
 
@@ -267,10 +267,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp TILDE  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT     &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
-&kp GRAVE  &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7   &kp NUMBER_8  &kp NUMBER_9          &kp NUMBER_0           &kp DOT
-&kp F12    &kp F1           &kp F2        &kp F3        &kp F4        &kp F5          &kp F6        &kp F7         &kp F8        &kp F9                &kp F10                &kp F11
-                                          &kp LG(D)     &trans        &kp LG(S)       &trans        &trans         &trans
+&kp TILDE  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT        &kp CARET        &kp AMPERSAND    &kp ASTERISK     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSPACE
+&kp GRAVE  &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5       &kp NUMBER_6     &kp NUMBER_7     &kp NUMBER_8     &kp NUMBER_9          &kp NUMBER_0           &kp DOT
+&kp F12    &kp F1           &kp F2        &kp F3        &kp F4        &kp F5             &kp F6           &kp F7           &kp F8           &kp F9                &kp F10                &kp F11
+                                          &trans        &trans        &kp LC(LG(F13))    &kp LC(LG(F14))  &kp LC(LG(F15))  &kp LC(LG(F16))
             >;
         };
 
@@ -282,28 +282,28 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp PAUSE_BREAK  &kp LG(F16)  &kp LG(F17)  &kp LG(F18)  &kp LG(F19)  &kp LG(F20)    &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP   &kp END         &kp PRINTSCREEN  &kp DELETE
-&kp CAPS         &kp LG(F11)  &kp LG(F12)  &kp LG(F13)  &kp LG(F14)  &kp LG(F15)    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT       &kp K_APP        &kp LG(K_APP)
-&kp SCROLLLOCK   &kp LG(F21)  &kp LG(F22)  &kp LG(F23)  &kp LG(F24)  &kp LG(F10)    &kp MINUS       &kp PLUS        &kp EQUAL     &kp UNDERSCORE  &kp BACKSLASH    &kp PIPE
-                                           &kp LG(F7)   &kp LG(F8)   &kp LG(F9)     &kp LG(R)       &trans          &kp LG(Z)
+&kp PAUSE_BREAK  &kp LG(F16)  &kp LG(F17)  &kp LG(F18)      &kp LG(F19)      &kp LG(F20)        &kp HOME         &kp PAGE_DOWN   &kp PAGE_UP   &kp END         &kp PRINTSCREEN  &kp DELETE
+&kp CAPS         &kp LG(F11)  &kp LG(F12)  &kp LG(F13)      &kp LG(F14)      &kp LG(F15)        &kp LEFT_ARROW   &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT       &kp K_APP        &kp LG(K_APP)
+&kp SCROLLLOCK   &kp LG(F21)  &kp LG(F22)  &kp LG(F23)      &kp LG(F24)      &kp LG(F10)        &kp MINUS        &kp PLUS        &kp EQUAL     &kp UNDERSCORE  &kp BACKSLASH    &kp PIPE
+                                           &kp LC(LG(F17))  &kp LC(LG(F18))  &kp LG(LC(F19))    &kp LC(LG(F20))  &none           &none
             >;
         };
 
         wm_control {
             bindings = <
-&kp LA(TAB)       &kp LG(LS(NUMBER_1))  &kp LG(LS(NUMBER_2))  &kp LG(LS(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LG(LS(N5))    &kp LG(LS(NUMBER_6))  &kp LG(LS(N7))  &kp LG(LS(N8))      &kp LG(LS(N9))  &kp LG(LS(N0))  &kp LA(TAB)
-&kp LG(TAB)       &kp LG(NUMBER_1)      &kp LG(NUMBER_2)      &kp LG(NUMBER_3)      &kp LG(NUMBER_4)      &kp LG(N5)        &kp LG(NUMBER_6)      &kp LG(N7)      &kp LG(N8)          &kp LG(N9)      &kp LG(N0)      &kp LG(TAB)
-&kp LG(LS(LEFT))  &kp LG(LC(NUMBER_1))  &kp LG(LC(NUMBER_2))  &kp LG(LC(NUMBER_3))  &kp LG(LC(NUMBER_4))  &kp LG(LC(N5))    &kp LG(LC(NUMBER_6))  &kp LG(LC(N7))  &kp LG(LC(N8))      &kp LG(LC(N9))  &kp LG(LC(N0))  &kp LG(LS(RIGHT))
-                                                              &none                 &kp LC(INSERT)        &kp LS(INSERT)    &kp LG(LC(ENTER))     &kp LG(Z)       &kp LG(LC(LS(UP)))
+&kp LA(TAB)       &kp LG(LS(NUMBER_1))  &kp LG(LS(NUMBER_2))  &kp LG(LS(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LG(LS(N5))    &kp LG(LS(NUMBER_6))  &kp LG(LS(N7))   &kp LG(LS(N8))   &kp LG(LS(N9))  &kp LG(LS(N0))  &kp LA(TAB)
+&kp LG(TAB)       &kp LG(NUMBER_1)      &kp LG(NUMBER_2)      &kp LG(NUMBER_3)      &kp LG(NUMBER_4)      &kp LG(N5)        &kp LG(NUMBER_6)      &kp LG(N7)       &kp LG(N8)       &kp LG(N9)      &kp LG(N0)      &kp LG(TAB)
+&kp LG(LS(LEFT))  &kp LG(LC(NUMBER_1))  &kp LG(LC(NUMBER_2))  &kp LG(LC(NUMBER_3))  &kp LG(LC(NUMBER_4))  &kp LG(LC(N5))    &kp LG(LC(NUMBER_6))  &kp LG(LC(N7))   &kp LG(LC(N8))   &kp LG(LC(N9))  &kp LG(LC(N0))  &kp LG(LS(RIGHT))
+                                                              &none                 &trans                &kp LS(INSERT)    &kp LC(LG(F21))       &kp LC(LG(F22))  &kp LG(LC(F23))
             >;
         };
 
         find_window {
             bindings = <
-&kp LS(F13)  &kp LS(F14)  &kp LS(F15)  &kp LS(F16)      &kp LS(F17)      &kp LS(F18)        &kp LS(F19)      &kp LS(F20)      &kp LS(F21)  &kp LS(F22)  &kp LS(F23)  &kp LS(F24)
-&kp F13      &kp F14      &kp F15      &kp F16          &kp F17          &kp F18            &kp F19          &kp F20          &kp F21      &kp F22      &kp F23      &kp F24
-&kp LC(F13)  &kp LC(F14)  &kp LC(F15)  &kp LC(F16)      &kp LC(F17)      &kp LC(F18)        &kp LC(F19)      &kp LC(F20)      &kp LC(F21)  &kp LC(F22)  &kp LC(F23)  &kp LC(F24)
-                                       &kp LC(LS(F13))  &kp LS(LC(F14))  &kp LC(LS(F15))    &kp LC(LS(F16))  &kp LS(LC(F17))  &none
+&kp LS(F13)  &kp LS(F14)  &kp LS(F15)  &kp LS(F16)      &kp LS(F17)      &kp LS(F18)        &kp LS(F19)      &kp LS(F20)  &kp LS(F21)  &kp LS(F22)  &kp LS(F23)  &kp LS(F24)
+&kp F13      &kp F14      &kp F15      &kp F16          &kp F17          &kp F18            &kp F19          &kp F20      &kp F21      &kp F22      &kp F23      &kp F24
+&kp LC(F13)  &kp LC(F14)  &kp LC(F15)  &kp LC(F16)      &kp LC(F17)      &kp LC(F18)        &kp LC(F19)      &kp LC(F20)  &kp LC(F21)  &kp LC(F22)  &kp LC(F23)  &kp LC(F24)
+                                       &kp LC(LG(F24))  &kp LA(LG(F13))  &kp LA(LG(F14))    &kp LG(LA(F15))  &trans       &none
             >;
         };
 
